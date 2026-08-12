@@ -1,0 +1,6 @@
+# Ignore environment files containing secrets
+.env
+# ignore everything within wallet_data_testnet
+wallet_data_testnet/*
+__pycache__/
+*.pyc
